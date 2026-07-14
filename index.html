@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゆらぎ呼吸ノート</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1c1c1e;
+    --muted: #6b6b70;
+    --accent: #1a2f4a;
+    --accent-soft: #eef2f7;
+    --border: #e2e6ea;
+    --link: #24466e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101318;
+      --text: #eceef1;
+      --muted: #a3a9b3;
+      --accent: #6f9bce;
+      --accent-soft: #1a2331;
+      --border: #2a2f3a;
+      --link: #8fb8e6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    line-height: 1.85;
+    color: var(--text);
+    background: var(--bg);
+    text-align: center;
+  }
+  h1 { color: var(--accent); font-size: 1.8em; }
+  p.tagline { color: var(--muted); font-size: 1.05em; }
+  nav.links {
+    margin-top: 32px;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+  }
+  nav.links a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  nav.links a:hover { background: var(--accent-soft); }
+  footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85em;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<h1>ゆらぎ呼吸ノート</h1>
+<p class="tagline">ひと呼吸して、今の気持ちのゆらぎを記録する。</p>
+
+<nav class="links">
+  <a href="support.html">サポート</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+</nav>
+
+<footer>ゆらぎ呼吸ノート</footer>
+</body>
+</html>
